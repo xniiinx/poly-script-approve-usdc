@@ -1,0 +1,1 @@
+# Polymarket USDC Approve Script 
